@@ -11,7 +11,7 @@ This means all RD3 settings inherit the same base record class: `RubberduckSetti
 
 Otherwise, adding a new setting is a very straightforward experience.
 
-### Adding a new setting to an existing SettingGroup
+## Adding a new setting
 
 This would be the most common case: you're writing a feature, and suddenly you come across a value that could/should be configurable, so you add a `//TODO make this configurable` comment and think "meh, I'll get back to this later".
 
@@ -43,7 +43,7 @@ The rest of the model is just specific types inheriting `TypedSettingGroup` or o
 
 When adding a setting that needs a new parent setting group, inherit `TypedSettingGroup` using another existing implementation as a reference.
 
-### Conventions
+## Conventions
 
 - Typed settings define a `public static T DefaultSettingValue { get; } = ...` property 
   - Typed settings' default constructor sets `DefaultValue = DefaultSettingValue`
