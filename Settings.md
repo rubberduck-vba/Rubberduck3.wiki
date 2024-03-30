@@ -22,7 +22,7 @@ This would be the most common case: you're writing a feature, and suddenly you c
 
 If you're "in the zone", it's probably a good idea to do this. In RD2 adding a new setting would entail crafting a UI for it, and then modifying the model all the way from the ViewModel to the serialized XML - in other words adding a new setting touches on multiple _layers_ and can make a simple configurable feature turn into a very complex endeavor, and there goes your focus.
 
-In RD3 however, you don't need to context-shift as much, because all you need to do is to inherit the correct record class type, and then go and add it to an appropriate existing setting group... and that's about it: you don't have to think about the settings UI at all.
+In RD3 however, you don't need to context-shift as much, because all you need to do is to inherit the correct record class type, and then go and add it to an appropriate existing setting group... and that's about it: you don't have to think about the settings UI at all - unless you're introducing a new data type, that is.
 
 Figuring out _which_ record class type to inherit would be the hard part.
 
